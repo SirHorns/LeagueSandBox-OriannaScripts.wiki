@@ -89,7 +89,7 @@ This particle is played when the ball is outside the Q or E leash range
 
 ***
 
-## Buff Related Paritcles
+## Buff Related Particles
 
 ### Spell E | Protect Buff
 These particles are applied to Ally Champs Orianna has placed the Ball on with E, they are all variations for each of her skins. It stays applied till TheBall buff is removed from the Ally either via outside leash range or death of the Ally or Orianna.
