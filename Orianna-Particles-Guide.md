@@ -68,13 +68,13 @@ These particles are used for the W damage/buff sector but it is unknown what con
 
 ### Spell R
 **OrianaDetonateCommand | OrianaDissonanceWave**
-#### Ally
+**Ally**
 |Use|Particle|
 |:----:|:----:|
 |Unkown|OrianaVacuumIndicator_ally.troy|
 |Unkown|Oriana_Shockwave_nova_ally.troy|
 
-#### Unsure
+**Unsure**
 |Use|Particle|
 |:----:|:----:|
 |Unkown|OrianaVacuumIndicator.troy|
@@ -83,7 +83,7 @@ These particles are used for the W damage/buff sector but it is unknown what con
 |Unkown|Oriana_Shockwave_nova.troy|
 
 ### Extra Spells
-**OrianaReturn**
+####OrianaReturn
 This particle is played when the ball is outside the Q or E leash range
 * Orianna_Ball_Flash.troy
 
