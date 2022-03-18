@@ -38,21 +38,21 @@ Used to show the leash range on Orianna's Ball when it is not attached to her or
 ### Spell W
 **OrianaDissonanceCommand**
 These particles are used for the W damage/buff sector but it is unknown what context each of the particles are used in.
-#### Ally
+**Ally**
 |Use|Particle|
 |:----:|:----:|
 |Unkown|OrianaDissonance_ally_green.troy|
 |Unkown|OrianaDissonance_ball_green.troy|
 |Unkown|OrianaDissonance_cas_green.troy|
 
-#### Enemy
+**Enemy**
 |Use|Particle|
 |:----:|:----:|
 |Unkown|OrianaDissonance_ally_red.troy|
 |Unkown|OrianaDissonance_ball_red.troy|
 |Unkown|OrianaDissonance_cas_red.troy|
 
-#### Unsure
+**Unsure**
 |Use|Particle|
 |:----:|:----:|
 |Unkown|OrianaDissonance_cas.troy|
