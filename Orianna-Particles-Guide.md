@@ -27,14 +27,16 @@ Used to show the leash range on Orianna's Ball when it is not attached to her or
 
 ## Spell Related Particles
  
-### Spell Q | OrianaIzunaCommand | OrianaIzuna
+### Spell Q
+#### OrianaIzunaCommand | OrianaIzuna
 |Use|Particle|
 |:----:|:----:|
 |Q Missle Particle | Oriana_Ghost_mis.troy|
 |Placed on Damaged Enemy | OrianaIzuna_tar|
 |Played at Ball landing location | Oriana_Izuna_nova.troy|
 
-### Spell W | OrianaDissonanceCommand
+### Spell W
+#### OrianaDissonanceCommand
 These particles are used for the W damage/buff sector but it is unknown what context each of the particles are used in.
 #### Ally
 |Use|Particle|
@@ -57,13 +59,15 @@ These particles are used for the W damage/buff sector but it is unknown what con
 |Unkown|OrianaDissonance_tar.troy|
 
 
-### Spell E | OrianaRedactCommand | OrianaRedact
+### Spell E
+#### OrianaRedactCommand | OrianaRedact
 |Use|Particle|
 |:----:|:----:|
 |Missile Particle|OrianaRedact_tar.troy|
 |Ball Leash Ring|OriannaEAllyRangeRing.troy|
 
-### Spell R | OrianaDetonateCommand | OrianaDissonanceWave
+### Spell R
+#### OrianaDetonateCommand | OrianaDissonanceWave
 #### Ally
 |Use|Particle|
 |:----:|:----:|
