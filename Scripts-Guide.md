@@ -11,9 +11,11 @@
 **Applied by W**
 * OrianaDissonanceAlly
 * OrianaDissonanceEnemy
+
 **Applied by E**
 * OrianaGhost
 * OrianaGhostSelf
 * OrianaRedactShield
+
 ### Spell Buffs
 ### Internal/Handler Buffs
