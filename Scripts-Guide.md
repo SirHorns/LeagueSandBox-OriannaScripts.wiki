@@ -8,6 +8,7 @@
 ## Buffs
 **Applied by Passive**
 * OrianaPowerDagger
+
 **Applied by W**
 * OrianaDissonanceAlly
 * OrianaDissonanceEnemy
