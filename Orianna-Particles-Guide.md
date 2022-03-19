@@ -29,11 +29,11 @@ Used to show the leash range on Orianna's Ball when it is not attached to her or
  
 ### Spell Q
 **OrianaIzunaCommand | OrianaIzuna**
-|Use|Particle|
-|:----:|:----:|
-|Q Missle Particle | Oriana_Ghost_mis.troy|
-|Placed on Damaged Enemy | OrianaIzuna_tar|
-|Played at Ball landing location | Oriana_Izuna_nova.troy|
+|Use|Particle|Notes:|
+|:----:|:----:|:----|
+|Q Missle Particle | Oriana_Ghost_mis.troy | Automatically used when missile is created |
+|Placed on Damaged Enemy | OrianaIzuna_tar | Manually place on hit target |
+|Played at Ball landing location | Oriana_Izuna_nova.troy | Manually place at ball landing position or simply |
 
 ### Spell W
 **OrianaDissonanceCommand**
