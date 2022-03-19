@@ -1,7 +1,7 @@
 A breakdown of all the particles used by Orianna as listed on the LeagueSandbox Wiki page.
 * Note: Some particles use different spellings of Orianna.
- * "Orianna"
- * "Oriana".
+ * "Orianna" might be used only by spells.
+ * "Oriana", might be used only by Buffs.
 
 ***
 
