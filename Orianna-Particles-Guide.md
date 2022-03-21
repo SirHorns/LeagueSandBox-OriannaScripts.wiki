@@ -68,19 +68,16 @@ These particles are used for the W damage/buff sector but it is unknown what con
 
 ### Spell R
 **OrianaDetonateCommand | OrianaDissonanceWave**
-**Ally**
-|Use|Particle|
-|:----:|:----:|
-|Unkown|OrianaVacuumIndicator_ally.troy|
-|Unkown|Oriana_Shockwave_nova_ally.troy|
 
 **Unsure**
-|Use|Particle|
-|:----:|:----:|
-|Unkown|OrianaVacuumIndicator.troy|
-|Unkown|OrianaVacuumIndicatorSelfNoRing.troy|
-|Unkown|OrianaVacuumIndicatorSelfRing.troy|
-|Unkown|Oriana_Shockwave_nova.troy|
+|Use|Particle|Notes|
+|:----:|:----:|:----|
+|Unkown|OrianaVacuumIndicator_ally.troy|  |
+|Unkown|Oriana_Shockwave_nova_ally.troy|  |
+|Pull in swirl particle|OrianaVacuumIndicator.troy| Manually place this particle at the ult position |
+|Unkown|OrianaVacuumIndicatorSelfNoRing.troy|  |
+|Unkown|OrianaVacuumIndicatorSelfRing.troy|  |
+|Unkown|Oriana_Shockwave_nova.troy|  |
 
 ### Extra Spells
 ####OrianaReturn
